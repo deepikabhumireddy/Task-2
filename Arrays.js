@@ -14,16 +14,16 @@ console.log("1. Reverse:", reverse);
 
 
 // 2. Check palindrome
-let str2 = "mada";
+let str2 = "madam";
 let rev2 = "";
 for (let i = str2.length - 1; i >= 0; i--) {
     rev2 += str2[i];
 }
-console.log("2. Palindroe:", str2 === rev2);
+console.log("2. Palindrome:", str2 === rev2);
 
 
 // 3. Count vowels
-let str3 = "javascip";
+let str3 = "javascript";
 let vowels = 0;
 for (let ch of str3.toLowerCase()) {
     if ("aeiou".includes(ch)) {
@@ -34,7 +34,7 @@ console.log("3. Vowels:", vowels);
 
 
 // 4. Count vowels and consonants
-let str4 = "hello worl";
+let str4 = "hello world";
 let v = 0, c = 0;
 for (let ch of str4.toLowerCase()) {
     if (ch >= "a" && ch <= "z") {
