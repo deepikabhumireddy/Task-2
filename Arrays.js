@@ -101,7 +101,7 @@ console.log("18. Reverse each word:", result18);
 
 
 // 19. Reverse order of words
-let str19 = "I love JavaScript";
+let str19 = "I love ";
 console.log("19. Reverse word order:", str19.split(" ").reverse().join(" "));
 
 
