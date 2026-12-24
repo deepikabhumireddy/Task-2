@@ -5,44 +5,12 @@
 
 
 // 1. Reverse a string
-let str1 = "hello";
+let str1 = "he";
 let reverse = "";
 for (let i = str1.length - 1; i >= 0; i--) {
     reverse += str1[i];
 }
 console.log("1. Reverse:", reverse);
-
-
-// 2. Check palindrome
-let str2 = "madam";
-let rev2 = "";
-for (let i = str2.length - 1; i >= 0; i--) {
-    rev2 += str2[i];
-}
-console.log("2. Palindrome:", str2 === rev2);
-
-
-// 3. Count vowels
-let str3 = "javascript";
-let vowels = 0;
-for (let ch of str3.toLowerCase()) {
-    if ("aeiou".includes(ch)) {
-        vowels++;
-    }
-}
-console.log("3. Vowels:", vowels);
-
-
-// 4. Count vowels and consonants
-let str4 = "hello world";
-let v = 0, c = 0;
-for (let ch of str4.toLowerCase()) {
-    if (ch >= "a" && ch <= "z") {
-        if ("aeiou".includes(ch)) v++;
-        else c++;
-    }
-}
-console.log("4. Vowels:", v, "Consonants:", c);
 
 
 // 5. Convert string to uppercase
@@ -202,3 +170,30 @@ for (let ch in freq20) {
 console.log("20. Most frequent character:", maxChar20);
 
 
+// 21. Longest substring without repeating characters
+let str21 = "abcabcbb";
+let longest21 = "";
+let current21 = "";
+for (let ch of str21) {
+    if (current21.includes(ch)) {
+        current21 = current21.slice(current21.indexOf(ch) + 1);
+    }
+    current21 += ch;
+    if (current21.length > longest21.length) {
+        longest21 = current21;
+    }
+}
+console.log("21. Longest unique substring:", longest21);
+
+
+// 22. Check string rotation
+let str22a = "abcd";
+let str22b = "cdab";
+let rotation22 = str22a.length === str22b.length &&
+    (str22a + str22a).includes(str22b);
+console.log("22. String rotation:", rotation22);
+
+
+// 23. Find longest palindromic substring
+let str23 = "babad";
+let longest23 = "";
