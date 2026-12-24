@@ -5,7 +5,7 @@
 
 
 // 1. Reverse a string
-let str1 = "he";
+let str1 = "bhavana";
 let reverse = "";
 for (let i = str1.length - 1; i >= 0; i--) {
     reverse += str1[i];
@@ -14,7 +14,7 @@ console.log("1. Reverse:", reverse);
 
 
 // 5. Convert string to uppercase
-let str5 = "hello world";
+let str5 = "hello bhavana";
 console.log("5. Uppercase:", str5.toUpperCase());
 
 
@@ -27,69 +27,8 @@ for (let ch of str6) {
 console.log("6. Character count:", count6);
 
 
-// 7. Remove all spaces
-let str7 = "hello world javascript";
-let result7 = "";
-for (let ch of str7) {
-    if (ch !== " ") result7 += ch;
-}
-console.log("7. Remove spaces:", result7);
 
 
-// 8. Count occurrence of a character
-let str8 = "programming";
-let target8 = "m";
-let count8 = 0;
-for (let ch of str8) {
-    if (ch === target8) count8++;
-}
-console.log("8. Character occurrence:", count8);
-
-
-// 9. Replace all occurrences of a character
-let str9 = "banana";
-let result9 = "";
-for (let ch of str9) {
-    if (ch === "a") result9 += "o";
-    else result9 += ch;
-}
-console.log("9. Replace character:", result9);
-
-
-// 10. Find first character
-let str10 = "javascript";
-console.log("10. First character:", str10[0]);
-
-
-// 11. Find first non-repeating character
-let str11 = "swiss";
-let answer11 = "";
-for (let i = 0; i < str11.length; i++) {
-    let count = 0;
-    for (let j = 0; j < str11.length; j++) {
-        if (str11[i] === str11[j]) count++;
-    }
-    if (count === 1) {
-        answer11 = str11[i];
-        break;
-    }
-}
-console.log("11. First non-repeating:", answer11);
-
-
-// 12. Find first repeating character
-let str12 = "programming";
-let answer12 = "";
-for (let i = 0; i < str12.length; i++) {
-    for (let j = i + 1; j < str12.length; j++) {
-        if (str12[i] === str12[j]) {
-            answer12 = str12[i];
-            break;
-        }
-    }
-    if (answer12 !== "") break;
-}
-console.log("12. First repeating:", answer12);
 
 
 // 13. Frequency of each character
@@ -168,32 +107,3 @@ for (let ch in freq20) {
     }
 }
 console.log("20. Most frequent character:", maxChar20);
-
-
-// 21. Longest substring without repeating characters
-let str21 = "abcabcbb";
-let longest21 = "";
-let current21 = "";
-for (let ch of str21) {
-    if (current21.includes(ch)) {
-        current21 = current21.slice(current21.indexOf(ch) + 1);
-    }
-    current21 += ch;
-    if (current21.length > longest21.length) {
-        longest21 = current21;
-    }
-}
-console.log("21. Longest unique substring:", longest21);
-
-
-// 22. Check string rotation
-let str22a = "abcd";
-let str22b = "cdab";
-let rotation22 = str22a.length === str22b.length &&
-    (str22a + str22a).includes(str22b);
-console.log("22. String rotation:", rotation22);
-
-
-// 23. Find longest palindromic substring
-let str23 = "babad";
-let longest23 = "";
