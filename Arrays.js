@@ -5,7 +5,7 @@
 
 
 // 1. Reverse a string
-let str1 = "he";
+let str1 = "praveen";
 let reverse = "";
 for (let i = str1.length - 1; i >= 0; i--) {
     reverse += str1[i];
@@ -14,7 +14,7 @@ console.log("1. Reverse:", reverse);
 
 
 // 5. Convert string to uppercase
-let str5 = "hello world";
+let str5 = "hello praveen";
 console.log("5. Uppercase:", str5.toUpperCase());
 
 
@@ -29,19 +29,7 @@ console.log("6. Character count:", count6);
 
 
 
-// 12. Find first repeating character
-let str12 = "programming";
-let answer12 = "";
-for (let i = 0; i < str12.length; i++) {
-    for (let j = i + 1; j < str12.length; j++) {
-        if (str12[i] === str12[j]) {
-            answer12 = str12[i];
-            break;
-        }
-    }
-    if (answer12 !== "") break;
-}
-console.log("12. First repeating:", answer12);
+
 
 
 // 13. Frequency of each character
@@ -120,69 +108,3 @@ for (let ch in freq20) {
     }
 }
 console.log("20. Most frequent character:", maxChar20);
-
-
-// 21. Longest substring without repeating characters
-let str21 = "abcabcbb";
-let longest21 = "";
-let current21 = "";
-for (let ch of str21) {
-    if (current21.includes(ch)) {
-        current21 = current21.slice(current21.indexOf(ch) + 1);
-    }
-    current21 += ch;
-    if (current21.length > longest21.length) {
-        longest21 = current21;
-    }
-}
-console.log("21. Longest unique substring:", longest21);
-
-
-// 22. Check string rotation
-let str22a = "abcd";
-let str22b = "cdab";
-let rotation22 = str22a.length === str22b.length &&
-    (str22a + str22a).includes(str22b);
-console.log("22. String rotation:", rotation22);
-
-
-// 23. Find longest palindromic substring
-let str23 = "babad";
-let longest23 = "";
-for (let i = 0; i < str23.length; i++) {
-    for (let j = i; j < str23.length; j++) {
-        let part = str23.slice(i, j + 1);
-        if (part === part.split("").reverse().join("") &&
-            part.length > longest23.length) {
-            longest23 = part;
-        }
-    }
-}
-console.log("23. Longest palindrome:", longest23);
-
-
-// 24. Check whether string contains only digits
-let str24 = "123456";
-let onlyDigits24 = str24.length > 0;
-for (let ch of str24) {
-    if (ch < "0" || ch > "9") {
-        onlyDigits24 = false;
-        break;
-    }
-}
-console.log("24. Only digits:", onlyDigits24);
-
-
-// 25. String compression
-let str25 = "aaabbccccd";
-let result25 = "";
-let count25 = 1;
-for (let i = 0; i < str25.length; i++) {
-    if (str25[i] === str25[i + 1]) {
-        count25++;
-    } else {
-        result25 += str25[i] + count25;
-        count25 = 1;
-    }
-}
-console.log("25. String compression:", result25);
