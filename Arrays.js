@@ -27,54 +27,6 @@ for (let ch of str6) {
 console.log("6. Character count:", count6);
 
 
-// 7. Remove all spaces
-let str7 = "hello world javascript";
-let result7 = "";
-for (let ch of str7) {
-    if (ch !== " ") result7 += ch;
-}
-console.log("7. Remove spaces:", result7);
-
-
-// 8. Count occurrence of a character
-let str8 = "programming";
-let target8 = "m";
-let count8 = 0;
-for (let ch of str8) {
-    if (ch === target8) count8++;
-}
-console.log("8. Character occurrence:", count8);
-
-
-// 9. Replace all occurrences of a character
-let str9 = "banana";
-let result9 = "";
-for (let ch of str9) {
-    if (ch === "a") result9 += "o";
-    else result9 += ch;
-}
-console.log("9. Replace character:", result9);
-
-
-// 10. Find first character
-let str10 = "javascript";
-console.log("10. First character:", str10[0]);
-
-
-// 11. Find first non-repeating character
-let str11 = "swiss";
-let answer11 = "";
-for (let i = 0; i < str11.length; i++) {
-    let count = 0;
-    for (let j = 0; j < str11.length; j++) {
-        if (str11[i] === str11[j]) count++;
-    }
-    if (count === 1) {
-        answer11 = str11[i];
-        break;
-    }
-}
-console.log("11. First non-repeating:", answer11);
 
 
 // 12. Find first repeating character
