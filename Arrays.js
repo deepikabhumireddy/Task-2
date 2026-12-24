@@ -5,7 +5,7 @@
 
 
 // 1. Reverse a string
-let str1 = "he";
+let str1 = "bhavana";
 let reverse = "";
 for (let i = str1.length - 1; i >= 0; i--) {
     reverse += str1[i];
@@ -14,7 +14,7 @@ console.log("1. Reverse:", reverse);
 
 
 // 5. Convert string to uppercase
-let str5 = "hello world";
+let str5 = "hello bhavana";
 console.log("5. Uppercase:", str5.toUpperCase());
 
 
@@ -29,19 +29,6 @@ console.log("6. Character count:", count6);
 
 
 
-// 12. Find first repeating character
-let str12 = "programming";
-let answer12 = "";
-for (let i = 0; i < str12.length; i++) {
-    for (let j = i + 1; j < str12.length; j++) {
-        if (str12[i] === str12[j]) {
-            answer12 = str12[i];
-            break;
-        }
-    }
-    if (answer12 !== "") break;
-}
-console.log("12. First repeating:", answer12);
 
 
 // 13. Frequency of each character
@@ -120,5 +107,3 @@ for (let ch in freq20) {
     }
 }
 console.log("20. Most frequent character:", maxChar20);
-
-
